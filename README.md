@@ -1,6 +1,6 @@
 # Task Manager X
 
-A small, fast task manager for Windows 11, written in Rust. One 3.3 MB program, nothing to install. It should also run on
+A small, fast task manager for Windows 11, written in Rust. One 3.5 MB program, nothing to install. It should also run on
 Windows 10, but has not been tried there.
 
 It shows processor, memory, graphics, disk and network activity live, and manages processes, startup apps and
@@ -8,8 +8,11 @@ services. NVIDIA GPUs get detailed readings: temperature, power, clocks, fan and
 
 ## Use it
 
-[Build it](#build), then run `target\release\TaskManagerX.exe`. To keep it, copy it to a folder of your choice; to remove it, delete it along with
-`%APPDATA%\TaskManagerX`, where settings are kept. Turn off **Start with Windows** in Settings first if you used it.
+Download `TaskManagerX.exe` from [Releases](https://github.com/cussyahhh/task-manager-x/releases/latest), or
+[build it](#build), and run it from any folder. It isn't signed, so Windows may show a SmartScreen warning the first time.
+
+To remove it, turn off **Start with Windows** in Settings if you used it, then delete the program and
+`%APPDATA%\TaskManagerX`, where settings are kept.
 
 | Page | What it does |
 |---|---|
@@ -98,7 +101,7 @@ Needs [Rust](https://rustup.rs) 1.95 or newer with the Visual Studio C++ build t
 cargo build --release
 ```
 
-The program is `target\release\TaskManagerX.exe`.
+The program is `target\release\TaskManagerX.exe`. The Visual C++ runtime is built in, so nothing else is needed to run it.
 
 ```powershell
 cargo test
