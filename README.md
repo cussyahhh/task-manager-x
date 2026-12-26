@@ -54,6 +54,10 @@ Task Manager X starts as a normal user and needs no administrator rights for mon
 | Network use per process | Unavailable | Yes |
 | Changing most services, startup apps for all users | Access denied | Yes |
 
+Tested as administrator: the readings, network use per process (within 3% of a known rate) and taking over from a
+normal copy. **Changing services and startup apps for all users has not been tested yet.** The user of Windows' most
+protected processes, such as `csrss.exe`, is shown as a dash even then.
+
 - Ending, suspending or restarting a process always asks first.
 - Processes Windows can't run without, such as `csrss.exe` and `lsass.exe`, are refused outright.
 - Startup and service changes ask first. Critical services get an extra warning.
