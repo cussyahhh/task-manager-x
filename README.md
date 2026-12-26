@@ -114,3 +114,8 @@ cargo test
 - `src/ui` has one file per page, using [egui](https://github.com/emilk/egui).
 - `src/host.rs` owns the window. Drawing is done on the processor, only when something changed, which avoids the
   memory a GPU context costs.
+
+## Licence
+
+[MIT](LICENSE). The open-source libraries built into the program are listed with their licences in
+[THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
