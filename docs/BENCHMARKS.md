@@ -1,6 +1,6 @@
 # Benchmark method and limits
 
-Results: [BENCHMARK_RESULTS.md](BENCHMARK_RESULTS.md), written by the tool, plus one marked section from other runs.
+Results: [BENCHMARK_RESULTS.md](BENCHMARK_RESULTS.md), written by the tool, plus a short section of other observations.
 
 ## Run it
 

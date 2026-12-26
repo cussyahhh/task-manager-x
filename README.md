@@ -28,13 +28,14 @@ Command line: `--tray` starts hidden in the notification area, `--page Processes
 
 ## Measured against Windows Task Manager
 
-On a Ryzen 7 7800X3D with 32 GB and an RTX 5080, both apps showing their process list:
+On a Ryzen 7 7800X3D with 32 GB and an RTX 5080, both apps showing their process list, left alone:
 
 | | Task Manager X | Windows Task Manager |
 |---|---|---|
-| Memory (private working set) | 51 MB | 126 MB |
-| Processor use, share of one core | about 1% | about 10 to 12% (separate runs, conditions not equal) |
-| Warm start to a visible window | 0.12 s | not measured |
+| Memory (private working set) | 52 MB | 144 MB |
+| Processor use, share of one core | 1.1% | 9.8% |
+| The same with 300 more processes | 1.1% | 17.4% |
+| Warm start to a visible window | 0.11 s | not measured |
 
 Start time and cold start of Windows Task Manager need an administrator prompt and have not been measured, so there
 is no claim about which app starts faster.
